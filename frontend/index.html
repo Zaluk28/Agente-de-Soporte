@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Centro Municipal de Servicios Digitales</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark">CM</span>
+        <div>
+          <strong>CMSD</strong>
+          <span>Centro Municipal de Servicios Digitales</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#tramites">Trámites</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Portal ciudadano</p>
+          <h1>Trámites municipales más simples, en línea y en sede.</h1>
+          <p>
+            Consulta requisitos, agenda citas, revisa expedientes y reporta
+            problemas de servicios públicos desde un solo lugar.
+          </p>
+          <a class="primary-link" href="#tramites">Ver trámites disponibles</a>
+        </div>
+      </section>
+
+      <section id="servicios" class="section">
+        <h2>Servicios principales</h2>
+        <div class="service-grid">
+          <article>
+            <h3>Constancia de residencia</h3>
+            <p>DPI vigente, recibo reciente y formulario SR-01.</p>
+          </article>
+          <article>
+            <h3>Registro de negocio pequeño</h3>
+            <p>Para emprendimientos con menos de cinco trabajadores.</p>
+          </article>
+          <article>
+            <h3>Pagos municipales</h3>
+            <p>Consulta y paga arbitrios con comprobante digital.</p>
+          </article>
+          <article>
+            <h3>Reportes ciudadanos</h3>
+            <p>Alumbrado, limpieza y baches con revisión en tres días hábiles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tramites" class="section split">
+        <div>
+          <h2>Atención y normativa</h2>
+          <p>
+            Toda solicitud recibe un número de expediente. Si faltan documentos,
+            el expediente queda pendiente hasta completar los requisitos.
+          </p>
+        </div>
+        <div class="info-panel">
+          <p><strong>Sede central:</strong> lunes a viernes, 8:00 a 16:00</p>
+          <p><strong>Kiosco digital:</strong> lunes a sábado, 8:00 a 18:00</p>
+          <p><strong>Teléfono:</strong> 1550</p>
+          <p><strong>Correo:</strong> ayuda@cmsd.local</p>
+        </div>
+      </section>
+    </main>
+
+    <section id="contacto" class="footer-band">
+      <p>Avenida Central 10-25, zona 1</p>
+      <p>Los pagos después de las 18:00 se registran el siguiente día hábil.</p>
+    </section>
+
+    <button class="chat-toggle" id="chatToggle" aria-label="Abrir chat">?</button>
+
+    <aside class="chat-widget open" id="chatWidget" aria-label="Chat de soporte">
+      <header class="chat-header">
+        <div>
+          <strong>Asistente CMSD</strong>
+          <span>Soporte con RAG</span>
+        </div>
+        <button id="closeChat" aria-label="Cerrar chat">×</button>
+      </header>
+      <div class="chat-messages" id="messages">
+        <div class="message bot">
+          Hola. Puedo ayudarte con trámites, horarios, requisitos, normativa y expedientes de ejemplo como EXP-2026-001.
+        </div>
+      </div>
+      <form class="chat-form" id="chatForm">
+        <input
+          id="messageInput"
+          type="text"
+          placeholder="Escribe tu pregunta..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Enviar</button>
+      </form>
+    </aside>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
